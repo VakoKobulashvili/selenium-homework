@@ -1,0 +1,1 @@
+{"uuid":"5d38526b-0eb7-4e8b-9969-320fc57d3b6e","name":"base.BaseTest.tearDown","children":["2f0dad2a-4e73-4050-bb06-4379db729bd1"],"description":"","befores":[],"afters":[{"name":"tearDown","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1768043183471,"stop":1768043183817}],"start":1768043183471,"stop":1768043183817}
